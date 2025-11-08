@@ -5,24 +5,16 @@
 - <b>Active Directory Home Lab for Endpoint Detection and Response</b>
   - (https://github.com/mortiz2031/LabURL)
 - <b>Creating a Virtual Network</b>
-  - (https://github.com/mortiz2031/LabURL)
+  - (https://youtu.be/APskQiKWE8M)
 - <b>Internal Network Vulnerabilities</b>
-  - (https://github.com/mortiz2031/LabURL)
+  - (https://youtu.be/7aJYZqbF838)
 - <b>Pentest SIM CTF</b>
   - (https://github.com/mortiz2031/LabURL)
   
 
 <h2>📄 Certifications</h2>
 
-- [CompTIA Security+](https://Certimage)
-
-<h2>📺 Popular YouTube Videos</h2>
-
-- [Creating a Virtual Network](https://youtu.be/APskQiKWE8M)
-- [A Day in the Life of a Cybersecurity Anayst](https://www.youtube.com/watch?v=uHy3oM7NnoU)
-- [How to Create a KeyLogger (C#)](https://www.youtube.com/watch?v=N-L9hklSlNk)
-- [Ransomware Demonstration (C#)](https://www.youtube.com/watch?v=OfvdQeh79s0)
-- [Is WGU Legit?](https://www.youtube.com/watch?v=E2MwRWxDBkA)
+- [CompTIA Security+](https://imgur.com/iUmfUBi)
 
 
 <h2> 🤳 Connect with me:</h2>
