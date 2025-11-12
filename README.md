@@ -3,7 +3,7 @@
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
 - <b>Active Directory Home Lab for Endpoint Detection and Response</b>
-  - (https://github.com/mortiz2031/LabURL)
+  - (https://github.com/mortiz2031/Active-Directory-Home-Lab/blob/main/README.md)
 - <b>Creating a Virtual Network</b>
   - (https://youtu.be/APskQiKWE8M)
 - <b>Internal Network Vulnerabilities</b>
